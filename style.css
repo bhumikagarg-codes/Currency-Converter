@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #6B9080;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    background-color: #A4C3B2 ;
+    padding: 2rem;
+    min-height: 45vh;
+    width: 40vw;
+    
+}
+form{
+    margin: 2rem 0 1rem 0;
+}
+
+form select,button,input{
+ width: 100%;
+ border: none;
+ outline: none;
+}
+form input{
+    border: 2px solid #313628;
+    font-size: 1rem;
+    height: 2rem;
+}
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+.dropdown i{
+    font-size: 1.75rem;
+    margin-top: 1rem;
+}
+.select-container img {
+  max-width: 2rem;
+}
+.select-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 6rem;
+    border-radius: 0.25rem;
+  border: 2px solid #313628;
+  padding: 2px;
+  margin-top: 0.5rem;
+}
+.select-container select {
+  font-size: 1rem;
+  /* width: auto; */
+}
+.msg{
+    display: flex;
+    justify-content: center;
+    margin: 1rem 0 1rem 0;
+}
+form button{
+    height: 2rem;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color:#313628;
+    color: #fff;
+    
+}
+.dropdown p{
+    font-size: 20px;
+}
